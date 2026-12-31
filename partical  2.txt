@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TechZone - Electronics Store</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+
+        header {
+            background-color: #142b45;
+            color: white;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            color: #00c8ff;
+        }
+
+        header input {
+            padding: 10px;
+            width: 250px;
+        }
+
+        nav {
+            background-color: #24527a;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+        }
+
+        .banner {
+            background-color: #cceeff;
+            text-align: center;
+            padding: 40px;
+            margin: 15px;
+        }
+
+        .banner h2 {
+            color: #142b45;
+        }
+
+        .products {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .product {
+            background-color: white;
+            width: 200px;
+            padding: 15px;
+            margin: 15px;
+            text-align: center;
+            border-radius: 8px;
+        }
+
+        .product img {
+            width: 150px;
+            height: 150px;
+            object-fit: contain;
+        }
+
+        .price {
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: #087db5;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        footer {
+            background-color: #142b45;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>TechZone</h1>
+    <input type="text" placeholder="Search Electronics">
+    <h3>Account | Cart</h3>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Mobiles</a>
+    <a href="#">Laptops</a>
+    <a href="#">Headphones</a>
+    <a href="#">Accessories</a>
+</nav>
+
+<div class="banner">
+    <h2>Welcome to TechZone</h2>
+    <h3>Upgrade Your Technology!</h3>
+    <p>Best Electronic Products at Affordable Prices</p>
+</div>
+
+<h2 style="text-align:center;">Our Electronic Products</h2>
+
+<div class="products">
+
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=300" alt="Mobile">
+        <h3>Smartphone</h3>
+        <p>Latest Android Phone</p>
+        <p class="price">₹9,999</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=300" alt="Laptop">
+        <h3>Laptop</h3>
+        <p>High Performance Laptop</p>
+        <p class="price">₹45,999</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300" alt="Headphones">
+        <h3>Headphones</h3>
+        <p>Wireless Headphones</p>
+        <p class="price">₹1,499</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300" alt="Watch">
+        <h3>Smart Watch</h3>
+        <p>Digital Smart Watch</p>
+        <p class="price">₹1,999</p>
+        <button>Add to Cart</button>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2027 TechZone. All Rights Reserved.</p>
+    <p>About Us | Contact Us | Privacy Policy</p>
+</footer>
+
+</body>
+</html>
